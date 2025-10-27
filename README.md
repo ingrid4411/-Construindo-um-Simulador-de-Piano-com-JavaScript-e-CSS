@@ -1,3 +1,8 @@
+<<<<<<< HEAD
+=======
+# -Construindo-um-Simulador-de-Piano-com-JavaScript-e-CSS
+dio
+>>>>>>> 39d16654f0510ee349f1fa4a8cccbf250b66b031
 # Simulador de Piano (JavaScript + CSS)
 
 ![Piano Simulator Preview](./assets/piano-preview.png)
@@ -37,4 +42,8 @@ Próximos passos sugeridos
 - Implementar melhor gerenciamento de sustain (pedal) mantendo as vozes vivas enquanto sustentadas.
 - Adicionar gravação/looping.
 
+<<<<<<< HEAD
 Divirta-se!
+=======
+Divirta-se!
+>>>>>>> 39d16654f0510ee349f1fa4a8cccbf250b66b031
